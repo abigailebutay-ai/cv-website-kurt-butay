@@ -4,7 +4,7 @@ A modern, responsive CV/portfolio website built with Next.js 15, Shadcn UI, and 
 
 ## 🚀 Live Demo
 
-[View Live Website](https://your-vercel-url.vercel.app) *(Replace with your actual Vercel deployment URL)*
+[View Live Website](cv-website-kurt-butay.vercel.app) 
 
 ## 📋 Project Overview
 
@@ -83,16 +83,16 @@ This project was built using:
 ## 📸 Screenshots
 
 ### v0.dev Generation Process
-*[Insert v0.dev project link/screenshot showing the AI generation process]*
+<img width="1919" height="901" alt="image" src="https://github.com/user-attachments/assets/0d90625f-9fd9-438f-9436-13fbe51e1ff5" />
 
 ### Dark Mode
-*[Insert screenshot of website in dark mode]*
+<img width="1919" height="909" alt="image" src="https://github.com/user-attachments/assets/63ac5663-79c1-48aa-827d-0dee141ba8f4" />
 
 ### Light Mode
-*[Insert screenshot of website in light mode]*
+<img width="1911" height="916" alt="image" src="https://github.com/user-attachments/assets/c20ffce4-3bb4-4551-9173-c8f7046d1f85" />
 
 ### Mobile Responsive
-*[Insert screenshot of mobile view]*
+<img width="503" height="800" alt="image" src="https://github.com/user-attachments/assets/606fe39c-aaca-4bf2-8c64-01d619857f7d" />
 
 ## 🚀 Getting Started
 
